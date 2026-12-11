@@ -24,6 +24,8 @@ python -m pip install -r requirements.txt
 python -m streamlit run main.py
 ```
 
+The opening page shows six sample rows. Select `North`, `South`, `East`, `West`, or `All` in the Region filter to update the totals and chart.
+
 ## How it works
 
 The app loads the local CSV, applies the selected region filter, and renders totals and a date-grouped chart. It does not send data to a remote service.
@@ -31,9 +33,12 @@ The app loads the local CSV, applies the selected region filter, and renders tot
 ## Project structure
 
 ```text
-main.py
-data/sample_sales.csv
-tests/
+08-data-dashboard/
+├── main.py
+├── data/
+│   └── sample_sales.csv
+└── tests/
+    └── test_dashboard.py
 ```
 
 ## Running the tests
